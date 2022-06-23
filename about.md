@@ -1,0 +1,1 @@
+This is the about page about the wiki. It is pretty cool actually.
